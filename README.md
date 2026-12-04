@@ -2,4 +2,4 @@
 
 Sorry! we've moved it again 😭 
 
-go to (Voxicons)[https://voxicons.github.io]
+go to [VOXICONS](https://voxicons.github.io)
